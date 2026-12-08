@@ -1,0 +1,16 @@
+# uEnv.txt for k24-smk-kd-sdt (K24 KD SOM + KD240 carrier)
+#
+# Template consumed by meta-voltumna/recipes-bsp/u-boot/u-boot-dummy.bb:
+# do_deploy expands the USR placeholder and deploys this file; the image
+# recipe expands the IMAGE_NAME placeholder at image creation time (see
+# bootimg-partition-w-uEnv.py).
+# boot.scr runs `env import -t` on this file and re-expands $image at boot
+# time (vs_optargs trick), so only variable assignments belong here.
+
+# krnfile and fdtfile are deployed in the rootfs at /.osdir/<image>/boot
+# (device-tree recipe installs the dtb as SMK-zynqmp-sck-kd-g-revA.dtb,
+# see UBOOT_DT_FILES and DTB_FILE_NAME in the machine conf)
+krnfile=Image
+fdtfile=SMK-zynqmp-sck-kd-g-revA.dtb
+image=@IMAGE_NAME@
+optargs=@USR@ quiet

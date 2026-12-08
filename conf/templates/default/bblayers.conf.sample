@@ -8,7 +8,7 @@ BBFILES ?= ""
 BBLAYERS ?= " \
   ##OEROOT##/../.. \
   ##OEROOT##/../../meta-elettra \
-  ##OEROOT##/../../meta-voltumna \
+  ##OEROOT##/../../meta-voltumna/meta-voltumna \
   ##OEROOT##/../../meta-artesyn \
   ##OEROOT##/../../meta-xilinx/meta-xilinx-core \
   ##OEROOT##/../../meta-xilinx/meta-xilinx-standalone \
