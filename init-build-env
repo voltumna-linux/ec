@@ -2,6 +2,11 @@
 # (sourced file, not executable: no shebang on purpose)
 BASEDIR="$(dirname -- "$(readlink -f -- "${BASH_SOURCE[0]}")")"
 
+# New bitbake aborts if BB_ENV_EXTRAWHITE (the old name of
+# BB_ENV_PASSTHROUGH_ADDITIONS) is present anywhere in the environment,
+# even inherited from the calling shell: drop it defensively.
+unset BB_ENV_EXTRAWHITE
+
 export BITBAKEDIR="${BASEDIR}/meta-voltumna/bitbake"
 export TEMPLATECONF="${BASEDIR}/conf/templates/default"
 
