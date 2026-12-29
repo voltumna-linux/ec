@@ -1,11 +1,11 @@
-SUMMARY = "Tha kernel module driver for VME ADIOS 5750"
+SUMMARY = "Tha kernel module driver for VME DIGIO 5715"
 LICENSE = "GPLv2"
 LIC_FILES_CHKSUM = "file://COPYING;md5=12f884d2ae1ff87c09e5b7ccc2c4ca7e"
 
 inherit module
 
-SRCREV = "3f0a519eaf9fd9f4a933bf7f1d6df73fc8b381fc"
-SRC_URI = "git://gitlab.elettra.eu/cs/drv/mods/adios.git;protocol=https;branch=master"
+SRCREV = "42bebe6be86595dbd53c559a81265b472c247781"
+SRC_URI = "git://gitlab.elettra.eu/cs/drv/mods/digio.git;protocol=https;branch=master"
 
 S = "${WORKDIR}/git"
 
@@ -16,4 +16,4 @@ do_install_append() {
 	install -m 0644 ${S}/udev/*.rules ${D}${sysconfdir}/udev/rules.d/
 }
 
-RPROVIDES_${PN} += "kernel-module-adios"
+RPROVIDES_${PN} += "kernel-module-digio"

@@ -1,11 +1,11 @@
-SUMMARY = "Tha kernel module driver for PSI PS CIP"
+SUMMARY = "Tha kernel module driver for VME TIP501"
 LICENSE = "GPLv2"
 LIC_FILES_CHKSUM = "file://COPYING;md5=12f884d2ae1ff87c09e5b7ccc2c4ca7e"
 
 inherit module
 
-SRCREV = "3d5ecc8b71c1bb1b5ba805f121fd4ec240703b4c"
-SRC_URI = "git://gitlab.elettra.eu/cs/drv/mods/pscip.git;protocol=https;branch=master"
+SRCREV = "9eb795f846f6e1c795ddd758b7bf5d55606e6b7b"
+SRC_URI = "git://gitlab.elettra.eu/cs/drv/mods/tip501.git;protocol=https;branch=master"
 
 S = "${WORKDIR}/git"
 
@@ -16,4 +16,4 @@ do_install_append() {
 	install -m 0644 ${S}/udev/*.rules ${D}${sysconfdir}/udev/rules.d/
 }
 
-RPROVIDES_${PN} += "kernel-module-pscip"
+RPROVIDES_${PN} += "kernel-module-tip501"

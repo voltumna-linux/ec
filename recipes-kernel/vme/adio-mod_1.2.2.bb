@@ -4,7 +4,7 @@ LIC_FILES_CHKSUM = "file://COPYING;md5=12f884d2ae1ff87c09e5b7ccc2c4ca7e"
 
 inherit module
 
-SRCREV = "6545b205125e7f41e78efba938bf181f331f2d7e"
+SRCREV = "0df051f01d31e9b993760943596e709ddef0f102"
 SRC_URI = "git://gitlab.elettra.eu/cs/drv/mods/adio.git;protocol=https;branch=master"
 
 S = "${WORKDIR}/git"
