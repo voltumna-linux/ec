@@ -1,11 +1,11 @@
-SUMMARY = "Tha kernel module driver for VME TIP600"
+SUMMARY = "Tha kernel module driver for VME TIP675"
 LICENSE = "GPL-2.0-only"
 LIC_FILES_CHKSUM = "file://COPYING;md5=12f884d2ae1ff87c09e5b7ccc2c4ca7e"
 
 inherit module
 
-SRCREV = "c4d1d2cd9e75a6e66dc4dbe7ba7f5f994f6cfc5d"
-SRC_URI = "git://gitlab.elettra.eu/cs/drv/mods/tip600.git;protocol=https;branch=master"
+SRCREV = "ebfa68f63753be791e7565f3b90d4cf8c0ef0396"
+SRC_URI = "git://gitlab.elettra.eu/cs/drv/mods/tip675.git;protocol=https;branch=master"
 
 S = "${WORKDIR}/git"
 
@@ -16,4 +16,4 @@ do_install:append() {
 	install -m 0644 ${S}/udev/*.rules ${D}${sysconfdir}/udev/rules.d/
 }
 
-RPROVIDES:${PN} += "kernel-module-tip600"
+RPROVIDES:${PN} += "kernel-module-tip675"
