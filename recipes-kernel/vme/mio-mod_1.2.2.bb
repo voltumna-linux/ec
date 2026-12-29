@@ -4,7 +4,7 @@ LIC_FILES_CHKSUM = "file://COPYING;md5=12f884d2ae1ff87c09e5b7ccc2c4ca7e"
 
 inherit module
 
-SRCREV = "a70e735611057e42e2ea680b8d956daa3c972308"
+SRCREV = "e56c8393e8df53515dc213f45cf5d13bbf8e9c04"
 SRC_URI = "git://gitlab.elettra.eu/cs/drv/mods/mio.git;protocol=https;branch=master"
 
 S = "${WORKDIR}/git"

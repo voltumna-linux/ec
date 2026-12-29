@@ -1,11 +1,11 @@
-SUMMARY = "Tha kernel module driver for PSI PS CIP"
+SUMMARY = "Tha kernel module driver for VME TIP866"
 LICENSE = "GPL-2.0-only"
 LIC_FILES_CHKSUM = "file://COPYING;md5=12f884d2ae1ff87c09e5b7ccc2c4ca7e"
 
 inherit module
 
-SRCREV = "3d5ecc8b71c1bb1b5ba805f121fd4ec240703b4c"
-SRC_URI = "git://gitlab.elettra.eu/cs/drv/mods/pscip.git;protocol=https;branch=master"
+SRCREV = "f9f1f5efe1c516ea738f431ed32eb92aefd20d28"
+SRC_URI = "git://gitlab.elettra.eu/cs/drv/mods/tip866.git;protocol=https;branch=master"
 
 S = "${WORKDIR}/git"
 
@@ -16,4 +16,4 @@ do_install:append() {
 	install -m 0644 ${S}/udev/*.rules ${D}${sysconfdir}/udev/rules.d/
 }
 
-RPROVIDES:${PN} += "kernel-module-pscip"
+RPROVIDES:${PN} += "kernel-module-tip866"
